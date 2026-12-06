@@ -1,1 +1,2 @@
-# Add project specific ProGuard rules here.
+-keepclassmembers class com.example.model.** { *; }
+-keep @androidx.annotation.Keep class * { *; }

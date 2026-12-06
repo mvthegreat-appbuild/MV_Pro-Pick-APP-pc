@@ -1,0 +1,11 @@
+*.iml
+.gradle
+local.properties
+/.idea/
+/captures/
+.navigation/
+output.json
+build/
+*-debug.log
+firestore-debug.log
+firebase-debug.log

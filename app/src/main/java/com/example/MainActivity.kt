@@ -13,9 +13,11 @@ import androidx.lifecycle.LifecycleEventObserver
 import androidx.lifecycle.compose.LocalLifecycleOwner
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.lifecycle.viewmodel.compose.viewModel
+import com.example.auth.authStateFlow
 import com.example.ui.StockProScreen
 import com.example.ui.TradeViewModel
 import com.example.ui.theme.StockProTheme
+import com.google.firebase.auth.FirebaseAuth
 
 class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
@@ -28,6 +30,10 @@ class MainActivity : ComponentActivity() {
             StockProTheme {
                 val viewModel: TradeViewModel = viewModel()
                 val uiState by viewModel.uiState.collectAsStateWithLifecycle()
+                val auth = FirebaseAuth.getInstance()
+                val currentUser by auth.authStateFlow().collectAsStateWithLifecycle(
+                    initialValue = auth.currentUser
+                )
 
                 val lifecycleOwner = LocalLifecycleOwner.current
                 DisposableEffect(lifecycleOwner) {
@@ -44,6 +50,7 @@ class MainActivity : ComponentActivity() {
 
                 StockProScreen(
                     uiState = uiState,
+                    currentUser = currentUser,
                     onSelectTab = viewModel::selectTab,
                     onSearchQueryChange = viewModel::updateSearchQuery,
                     onRefresh = viewModel::refresh,

@@ -74,7 +74,7 @@ data class TradeUiState(
         get() = when (activeTab) {
             FeedTab.STOCKPRO -> spSnapshot
             FeedTab.MOTILAL -> moSnapshot
-            FeedTab.MTF -> null
+            FeedTab.MTF, FeedTab.PAPER -> null
         }
 }
 
@@ -404,7 +404,7 @@ class TradeViewModel(application: Application) : AndroidViewModel(application) {
     }
 
     private fun computeFilteredTrades(state: TradeUiState): List<EvaluatedTrade> {
-        if (state.activeTab == FeedTab.MTF) return emptyList()
+        if (state.activeTab == FeedTab.MTF || state.activeTab == FeedTab.PAPER) return emptyList()
         val snapshot = state.activeSnapshot ?: return emptyList()
         val evaluated = snapshot.feed.trades.map { trade ->
             TradeEvaluator.evaluate(trade, state.cmpMap)

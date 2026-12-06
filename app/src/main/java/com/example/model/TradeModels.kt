@@ -64,12 +64,14 @@ enum class FeedTab(
 ) {
     STOCKPRO("sp", "positional_trades.json"),
     MOTILAL("mo", "motilal_trades.json"),
-    MTF("mtf", "");
+    MTF("mtf", ""),
+    PAPER("pt", "");
 
     companion object {
         fun fromKey(key: String?): FeedTab = when (key) {
             MOTILAL.key -> MOTILAL
             MTF.key -> MTF
+            PAPER.key -> PAPER
             else -> STOCKPRO
         }
     }

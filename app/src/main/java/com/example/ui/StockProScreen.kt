@@ -68,7 +68,9 @@ import com.example.domain.MtfStock
 import com.example.domain.TradeEvaluator
 import com.example.model.FeedTab
 import com.example.ui.components.MtfCalculatorContent
+import com.example.ui.components.PaperTradeTabContent
 import com.example.ui.components.TradeCard
+import com.google.firebase.auth.FirebaseUser
 import com.example.ui.theme.BgDeep
 import com.example.ui.theme.BgGlow
 import com.example.ui.theme.FooterText
@@ -88,6 +90,7 @@ import com.example.ui.theme.TextPrimary
 @Composable
 fun StockProScreen(
     uiState: TradeUiState,
+    currentUser: FirebaseUser?,
     onSelectTab: (FeedTab) -> Unit,
     onSearchQueryChange: (String) -> Unit,
     onRefresh: () -> Unit,
@@ -114,6 +117,7 @@ fun StockProScreen(
 ) {
     val uriHandler = LocalUriHandler.current
     val isMtfTab = uiState.activeTab == FeedTab.MTF
+    val isPaperTab = uiState.activeTab == FeedTab.PAPER
 
     Box(
         modifier = modifier
@@ -189,6 +193,24 @@ fun StockProScreen(
                             item(key = "mtf_footer") {
                                 Text(
                                     text = stringResource(R.string.mtf_disclaimer),
+                                    fontSize = 10.sp,
+                                    lineHeight = 16.sp,
+                                    color = FooterText,
+                                    modifier = Modifier.padding(top = 4.dp)
+                                )
+                            }
+                        } else if (isPaperTab) {
+                            item(key = "paper_trade_content") {
+                                PaperTradeTabContent(
+                                    currentUser = currentUser,
+                                    cmpMap = uiState.cmpMap,
+                                    onRefreshCmp = onRefresh
+                                )
+                            }
+
+                            item(key = "paper_footer") {
+                                Text(
+                                    text = stringResource(R.string.paper_disclaimer),
                                     fontSize = 10.sp,
                                     lineHeight = 16.sp,
                                     color = FooterText,
@@ -311,11 +333,13 @@ private fun HeaderSection(uiState: TradeUiState) {
         FeedTab.STOCKPRO -> stringResource(R.string.title_stockpro)
         FeedTab.MOTILAL -> stringResource(R.string.title_motilal)
         FeedTab.MTF -> stringResource(R.string.title_mtf)
+        FeedTab.PAPER -> stringResource(R.string.title_paper)
     }
     val subtitle = when (uiState.activeTab) {
         FeedTab.STOCKPRO -> stringResource(R.string.subtitle_stockpro)
         FeedTab.MOTILAL -> stringResource(R.string.subtitle_motilal)
         FeedTab.MTF -> stringResource(R.string.subtitle_mtf)
+        FeedTab.PAPER -> stringResource(R.string.subtitle_paper)
     }
 
     Column(
@@ -345,6 +369,13 @@ private fun HeaderSection(uiState: TradeUiState) {
         if (uiState.activeTab == FeedTab.MTF) {
             Text(
                 text = stringResource(R.string.header_mtf_desc),
+                fontSize = 11.sp,
+                lineHeight = 17.sp,
+                color = TextMuted
+            )
+        } else if (uiState.activeTab == FeedTab.PAPER) {
+            Text(
+                text = stringResource(R.string.header_paper_desc),
                 fontSize = 11.sp,
                 lineHeight = 17.sp,
                 color = TextMuted
@@ -395,8 +426,8 @@ private fun TabBar(
 ) {
     val fontScale = LocalDensity.current.fontScale
     BoxWithConstraints(modifier = Modifier.fillMaxWidth()) {
-        val useWeightedRow = maxWidth >= 260.dp && fontScale <= 1.35f
-        val compactText = maxWidth < 345.dp || fontScale > 1.1f
+        val useWeightedRow = maxWidth >= 420.dp && fontScale <= 1.15f
+        val compactText = maxWidth < 500.dp || fontScale > 1.1f
         val rowModifier = if (useWeightedRow) {
             Modifier.fillMaxWidth()
         } else {
@@ -414,10 +445,11 @@ private fun TabBar(
                         FeedTab.STOCKPRO -> 0.92f
                         FeedTab.MOTILAL -> 1.15f
                         FeedTab.MTF -> 1.03f
+                        FeedTab.PAPER -> 1.03f
                     }
                     Modifier.weight(weight)
                 } else {
-                    Modifier.widthIn(min = 104.dp)
+                    Modifier.widthIn(min = 96.dp)
                 }.testTag("tab_${tab.key}")
             }
             TabButton(
@@ -440,6 +472,13 @@ private fun TabBar(
                 compact = compactText,
                 onClick = { onSelectTab(FeedTab.MTF) },
                 modifier = itemModifier(FeedTab.MTF)
+            )
+            TabButton(
+                label = stringResource(R.string.tab_paper),
+                selected = activeTab == FeedTab.PAPER,
+                compact = compactText,
+                onClick = { onSelectTab(FeedTab.PAPER) },
+                modifier = itemModifier(FeedTab.PAPER)
             )
         }
     }

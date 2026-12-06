@@ -1,0 +1,134 @@
+{
+  "entities": {
+    "PaperTrade": {
+      "title": "PaperTrade",
+      "description": "User-authored swing paper trade with entry, target, stop-loss, planned duration, and exit outcomes.",
+      "type": "object",
+      "properties": {
+        "userId": {
+          "type": "string",
+          "description": "Authenticated Firebase UID of the trade owner."
+        },
+        "symbol": {
+          "type": "string",
+          "description": "Uppercase NSE stock ticker symbol (e.g., HDFCBANK)."
+        },
+        "companyName": {
+          "type": "string",
+          "description": "Human-readable company name."
+        },
+        "tradeMode": {
+          "type": "string",
+          "enum": ["SWING"],
+          "description": "Restricted strictly to SWING trades."
+        },
+        "entryPrice": {
+          "type": "number",
+          "description": "Entry price in INR."
+        },
+        "targetPrice": {
+          "type": "number",
+          "description": "Target price in INR (must exceed entryPrice)."
+        },
+        "stopLossPrice": {
+          "type": "number",
+          "description": "Stop-loss price in INR (must be positive and below entryPrice)."
+        },
+        "quantity": {
+          "type": "integer",
+          "description": "Number of shares in the paper trade position."
+        },
+        "plannedDays": {
+          "type": "integer",
+          "description": "Planned swing holding duration in days (minimum 2 days, max 365)."
+        },
+        "status": {
+          "type": "string",
+          "enum": ["OPEN", "TARGET_HIT", "SL_HIT", "CLOSED"],
+          "description": "Lifecycle status of the swing paper trade."
+        },
+        "exitPrice": {
+          "type": "number",
+          "description": "Optional actual exit price when closed."
+        },
+        "actualDaysTaken": {
+          "type": "integer",
+          "description": "Optional actual days held when closed."
+        },
+        "notes": {
+          "type": "string",
+          "description": "Optional user trade thesis or swing notes."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp set via FieldValue.serverTimestamp()."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp set via FieldValue.serverTimestamp()."
+        }
+      },
+      "required": [
+        "userId",
+        "symbol",
+        "companyName",
+        "tradeMode",
+        "entryPrice",
+        "targetPrice",
+        "stopLossPrice",
+        "quantity",
+        "plannedDays",
+        "status",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "PaperProfile": {
+      "title": "PaperProfile",
+      "description": "User-level paper swing portfolio capital configuration.",
+      "type": "object",
+      "properties": {
+        "userId": {
+          "type": "string",
+          "description": "Authenticated Firebase UID of the portfolio owner."
+        },
+        "startingCapital": {
+          "type": "number",
+          "description": "Virtual swing trading capital in INR."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp set via FieldValue.serverTimestamp()."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp set via FieldValue.serverTimestamp()."
+        }
+      },
+      "required": [
+        "userId",
+        "startingCapital",
+        "createdAt",
+        "updatedAt"
+      ]
+    }
+  },
+  "firestore": {
+    "/users/{userId}/paper_trades/{tradeId}": {
+      "schema": {
+        "$ref": "#/entities/PaperTrade"
+      },
+      "description": "User-scoped swing paper trades collection."
+    },
+    "/users/{userId}/paper_profile/{docId}": {
+      "schema": {
+        "$ref": "#/entities/PaperProfile"
+      },
+      "description": "User-scoped paper trading portfolio configuration (settings document)."
+    }
+  }
+}

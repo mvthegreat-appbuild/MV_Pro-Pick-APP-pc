@@ -1,0 +1,156 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /{document=**} {
+      allow read, write: if false;
+    }
+
+    function isValidId(id) {
+      return id is string && id.size() >= 1 && id.size() <= 128 && id.matches('^[a-zA-Z0-9_\\-]+$');
+    }
+
+    function incoming() {
+      return request.resource.data;
+    }
+
+    function existing() {
+      return resource.data;
+    }
+
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function isOwner(userId) {
+      return isSignedIn() && request.auth.uid == userId;
+    }
+
+    function isValidPaperTrade(data, userId) {
+      return data.userId is string &&
+             data.userId == userId &&
+             data.symbol is string &&
+             data.symbol.size() >= 1 &&
+             data.symbol.size() <= 32 &&
+             data.companyName is string &&
+             data.companyName.size() >= 1 &&
+             data.companyName.size() <= 100 &&
+             data.tradeMode is string &&
+             data.tradeMode == 'SWING' &&
+             data.entryPrice is number &&
+             data.entryPrice > 0 &&
+             data.entryPrice <= 10000000 &&
+             data.targetPrice is number &&
+             data.targetPrice > data.entryPrice &&
+             data.targetPrice <= 10000000 &&
+             data.stopLossPrice is number &&
+             data.stopLossPrice > 0 &&
+             data.stopLossPrice < data.entryPrice &&
+             data.quantity is int &&
+             data.quantity >= 1 &&
+             data.quantity <= 10000000 &&
+             data.plannedDays is int &&
+             data.plannedDays >= 2 &&
+             data.plannedDays <= 365 &&
+             data.status in ['OPEN', 'TARGET_HIT', 'SL_HIT', 'CLOSED'] &&
+             (!('exitPrice' in data) || (data.exitPrice is number && data.exitPrice > 0 && data.exitPrice <= 10000000)) &&
+             (!('actualDaysTaken' in data) || (data.actualDaysTaken is int && data.actualDaysTaken >= 1 && data.actualDaysTaken <= 3650)) &&
+             (!('notes' in data) || (data.notes is string && data.notes.size() <= 500)) &&
+             data.createdAt is timestamp &&
+             data.createdAt <= request.time &&
+             data.updatedAt is timestamp &&
+             data.updatedAt <= request.time;
+    }
+
+    function isValidPaperProfile(data, userId) {
+      return data.userId is string &&
+             data.userId == userId &&
+             data.startingCapital is number &&
+             data.startingCapital >= 1000 &&
+             data.startingCapital <= 1000000000 &&
+             data.createdAt is timestamp &&
+             data.createdAt <= request.time &&
+             data.updatedAt is timestamp &&
+             data.updatedAt <= request.time;
+    }
+
+    match /users/{userId}/paper_trades/{tradeId} {
+      allow list: if isOwner(userId);
+      allow get: if isOwner(userId) && isValidId(userId) && isValidId(tradeId);
+
+      allow create: if isOwner(userId) &&
+                       isValidId(userId) &&
+                       isValidId(tradeId) &&
+                       incoming().keys().hasAll([
+                         'userId', 'symbol', 'companyName', 'tradeMode',
+                         'entryPrice', 'targetPrice', 'stopLossPrice',
+                         'quantity', 'plannedDays', 'status',
+                         'createdAt', 'updatedAt'
+                       ]) &&
+                       incoming().keys().hasOnly([
+                         'userId', 'symbol', 'companyName', 'tradeMode',
+                         'entryPrice', 'targetPrice', 'stopLossPrice',
+                         'quantity', 'plannedDays', 'status',
+                         'exitPrice', 'actualDaysTaken', 'notes',
+                         'createdAt', 'updatedAt'
+                       ]) &&
+                       incoming().status == 'OPEN' &&
+                       !('exitPrice' in incoming()) &&
+                       !('actualDaysTaken' in incoming()) &&
+                       isValidPaperTrade(incoming(), userId);
+
+      allow update: if isOwner(userId) &&
+                       isValidId(userId) &&
+                       isValidId(tradeId) &&
+                       isValidPaperTrade(incoming(), userId) &&
+                       existing().status == 'OPEN' &&
+                       incoming().userId == existing().userId &&
+                       incoming().tradeMode == existing().tradeMode &&
+                       incoming().symbol == existing().symbol &&
+                       incoming().createdAt == existing().createdAt &&
+                       (
+                         (
+                           incoming().status == 'OPEN' &&
+                           incoming().diff(existing()).affectedKeys().hasOnly([
+                             'companyName', 'entryPrice', 'targetPrice',
+                             'stopLossPrice', 'quantity', 'plannedDays',
+                             'notes', 'updatedAt'
+                           ])
+                         ) ||
+                         (
+                           incoming().status in ['TARGET_HIT', 'SL_HIT', 'CLOSED'] &&
+                           ('exitPrice' in incoming()) &&
+                           ('actualDaysTaken' in incoming()) &&
+                           incoming().diff(existing()).affectedKeys().hasOnly([
+                             'status', 'exitPrice', 'actualDaysTaken', 'notes', 'updatedAt'
+                           ])
+                         )
+                       );
+
+      allow delete: if isOwner(userId) && isValidId(userId) && isValidId(tradeId);
+    }
+
+    match /users/{userId}/paper_profile/{docId} {
+      allow list: if isOwner(userId);
+      allow get: if isOwner(userId) && isValidId(userId) && docId == 'settings';
+
+      allow create: if isOwner(userId) &&
+                       isValidId(userId) &&
+                       docId == 'settings' &&
+                       incoming().keys().hasAll(['userId', 'startingCapital', 'createdAt', 'updatedAt']) &&
+                       incoming().keys().hasOnly(['userId', 'startingCapital', 'createdAt', 'updatedAt']) &&
+                       isValidPaperProfile(incoming(), userId);
+
+      allow update: if isOwner(userId) &&
+                       isValidId(userId) &&
+                       docId == 'settings' &&
+                       isValidPaperProfile(incoming(), userId) &&
+                       incoming().userId == existing().userId &&
+                       incoming().createdAt == existing().createdAt &&
+                       incoming().diff(existing()).affectedKeys().hasOnly([
+                         'startingCapital', 'updatedAt'
+                       ]);
+
+      allow delete: if isOwner(userId) && isValidId(userId) && docId == 'settings';
+    }
+  }
+}
