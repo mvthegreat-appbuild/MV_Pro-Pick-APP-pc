@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T14:17:23.902923+00:00",
+ "updated": "2026-12-16T22:15:18.090782+00:00",
  "channel": "motilaloswalofficial",
  "trades": [
   {
@@ -70,7 +70,7 @@
    "status_text": "Active",
    "symbol_nse": "SIEMENS",
    "cmp": 3765.0,
-   "cmp_time": "2026-12-16T19:46:47.843371+05:30"
+   "cmp_time": "2026-12-17T03:44:42.610457+05:30"
   },
   {
    "name": "BLUESTONE",
@@ -105,7 +105,7 @@
    "status_text": "Active",
    "symbol_nse": "BLUESTONE",
    "cmp": 734.7,
-   "cmp_time": "2026-12-16T19:46:47.843371+05:30"
+   "cmp_time": "2026-12-17T03:44:42.610457+05:30"
   },
   {
    "name": "OLECTRA",
@@ -140,7 +140,7 @@
    "status_text": "Stop loss hit",
    "symbol_nse": "OLECTRA",
    "cmp": 987.9,
-   "cmp_time": "2026-12-16T19:46:47.843371+05:30"
+   "cmp_time": "2026-12-17T03:44:42.610457+05:30"
   },
   {
    "name": "NAVINFLUOR",
@@ -175,7 +175,7 @@
    "status_text": "Target hit",
    "symbol_nse": "NAVINFLUOR",
    "cmp": 11689.0,
-   "cmp_time": "2026-12-16T19:46:47.843371+05:30"
+   "cmp_time": "2026-12-17T03:44:42.610457+05:30"
   },
   {
    "name": "MANKIND",
@@ -210,7 +210,7 @@
    "status_text": "Target hit",
    "symbol_nse": "MANKIND",
    "cmp": 2806.0,
-   "cmp_time": "2026-12-16T19:46:47.843371+05:30"
+   "cmp_time": "2026-12-17T03:44:42.610457+05:30"
   },
   {
    "name": "MAZDOCK",
@@ -245,7 +245,7 @@
    "status_text": "Active",
    "symbol_nse": "MAZDOCK",
    "cmp": 1873.8,
-   "cmp_time": "2026-12-16T19:46:47.843371+05:30"
+   "cmp_time": "2026-12-17T03:44:42.610457+05:30"
   },
   {
    "name": "DRREDDY",
@@ -280,7 +280,7 @@
    "status_text": "Stop loss hit",
    "symbol_nse": "DRREDDY",
    "cmp": 1371.0,
-   "cmp_time": "2026-12-16T19:46:47.843371+05:30"
+   "cmp_time": "2026-12-17T03:44:42.610457+05:30"
   },
   {
    "name": "RATNAVEER",
@@ -315,7 +315,7 @@
    "status_text": "Target hit",
    "symbol_nse": "RATNAVEER",
    "cmp": 514.5,
-   "cmp_time": "2026-12-16T19:46:47.843371+05:30"
+   "cmp_time": "2026-12-17T03:44:42.610457+05:30"
   },
   {
    "name": "TECHM",
@@ -350,7 +350,7 @@
    "status_text": "Stop loss hit",
    "symbol_nse": "TECHM",
    "cmp": 945.0,
-   "cmp_time": "2026-12-16T19:46:47.843371+05:30"
+   "cmp_time": "2026-12-17T03:44:42.610457+05:30"
   },
   {
    "name": "POONAWALLA",
@@ -385,7 +385,7 @@
    "status_text": "Stop loss hit",
    "symbol_nse": "POONAWALLA",
    "cmp": 521.25,
-   "cmp_time": "2026-12-16T19:46:47.843371+05:30"
+   "cmp_time": "2026-12-17T03:44:42.610457+05:30"
   },
   {
    "name": "PERSISTENT",
@@ -420,7 +420,7 @@
    "status_text": "Active",
    "symbol_nse": "PERSISTENT",
    "cmp": 6292.5,
-   "cmp_time": "2026-12-16T19:46:47.843371+05:30"
+   "cmp_time": "2026-12-17T03:44:42.610457+05:30"
   },
   {
    "name": "MEESHO",
@@ -455,7 +455,7 @@
    "status_text": "Active",
    "symbol_nse": "MEESHO",
    "cmp": 261.6,
-   "cmp_time": "2026-12-16T19:46:47.843371+05:30"
+   "cmp_time": "2026-12-17T03:44:42.610457+05:30"
   },
   {
    "name": "GAIL",
@@ -490,7 +490,7 @@
    "status_text": "Stop loss hit",
    "symbol_nse": "GAIL",
    "cmp": 187.26,
-   "cmp_time": "2026-12-16T19:46:47.843371+05:30"
+   "cmp_time": "2026-12-17T03:44:42.610457+05:30"
   },
   {
    "name": "COFORGE",
@@ -525,7 +525,7 @@
    "status_text": "Target hit",
    "symbol_nse": "COFORGE",
    "cmp": 2258.0,
-   "cmp_time": "2026-12-16T19:46:47.843371+05:30"
+   "cmp_time": "2026-12-17T03:44:42.610457+05:30"
   },
   {
    "name": "CDSL",
@@ -560,7 +560,7 @@
    "status_text": "Stop loss hit",
    "symbol_nse": "CDSL",
    "cmp": 1401.2,
-   "cmp_time": "2026-12-16T19:46:47.843371+05:30"
+   "cmp_time": "2026-12-17T03:44:42.610457+05:30"
   },
   {
    "name": "APLAPOLLO",
@@ -595,7 +595,7 @@
    "status_text": "Stop loss hit",
    "symbol_nse": "APLAPOLLO",
    "cmp": 1589.7,
-   "cmp_time": "2026-12-16T19:46:47.843371+05:30"
+   "cmp_time": "2026-12-17T03:44:42.610457+05:30"
   },
   {
    "name": "MOLBIO",
@@ -630,7 +630,7 @@
    "status_text": "Stop loss hit",
    "symbol_nse": "MOLBIO",
    "cmp": 1442.0,
-   "cmp_time": "2026-12-16T19:46:47.843371+05:30"
+   "cmp_time": "2026-12-17T03:44:42.610457+05:30"
   },
   {
    "name": "MCX",
@@ -665,7 +665,7 @@
    "status_text": "Target hit",
    "symbol_nse": "MCX",
    "cmp": 3955.0,
-   "cmp_time": "2026-12-16T19:46:47.843371+05:30"
+   "cmp_time": "2026-12-17T03:44:42.610457+05:30"
   },
   {
    "name": "INDIGO",
@@ -700,7 +700,7 @@
    "status_text": "Active",
    "symbol_nse": "INDIGO",
    "cmp": 5800.0,
-   "cmp_time": "2026-12-16T19:46:47.843371+05:30"
+   "cmp_time": "2026-12-17T03:44:42.610457+05:30"
   },
   {
    "name": "UNIONBANK",
@@ -735,7 +735,7 @@
    "status_text": "Target hit",
    "symbol_nse": "UNIONBANK",
    "cmp": 195.65,
-   "cmp_time": "2026-12-16T19:46:47.843371+05:30"
+   "cmp_time": "2026-12-17T03:44:42.610457+05:30"
   },
   {
    "name": "GLENMARK",
@@ -770,7 +770,7 @@
    "status_text": "Stop loss hit",
    "symbol_nse": "GLENMARK",
    "cmp": 3125.2,
-   "cmp_time": "2026-12-16T19:46:47.843371+05:30"
+   "cmp_time": "2026-12-17T03:44:42.610457+05:30"
   },
   {
    "name": "HCLTECH",
@@ -805,7 +805,7 @@
    "status_text": "Stop loss hit",
    "symbol_nse": "HCLTECH",
    "cmp": 1462.0,
-   "cmp_time": "2026-12-16T19:46:47.843371+05:30"
+   "cmp_time": "2026-12-17T03:44:42.610457+05:30"
   },
   {
    "name": "PAYTM",
@@ -840,7 +840,7 @@
    "status_text": "Target hit",
    "symbol_nse": "PAYTM",
    "cmp": 1650.4,
-   "cmp_time": "2026-12-16T19:46:47.843371+05:30"
+   "cmp_time": "2026-12-17T03:44:42.610457+05:30"
   },
   {
    "name": "LALPATHLAB",
@@ -875,7 +875,7 @@
    "status_text": "Stop loss hit",
    "symbol_nse": "LALPATHLAB",
    "cmp": 2039.8,
-   "cmp_time": "2026-12-16T19:46:47.843371+05:30"
+   "cmp_time": "2026-12-17T03:44:42.610457+05:30"
   },
   {
    "name": "SAREGAMA",
@@ -910,7 +910,7 @@
    "status_text": "Target hit",
    "symbol_nse": "SAREGAMA",
    "cmp": 541.0,
-   "cmp_time": "2026-12-16T19:46:47.843371+05:30"
+   "cmp_time": "2026-12-17T03:44:42.610457+05:30"
   },
   {
    "name": "ADANIPORTS",
@@ -945,7 +945,7 @@
    "status_text": "Active",
    "symbol_nse": "ADANIPORTS",
    "cmp": 1837.2,
-   "cmp_time": "2026-12-16T19:46:47.843371+05:30"
+   "cmp_time": "2026-12-17T03:44:42.610457+05:30"
   },
   {
    "name": "BSE",
@@ -980,7 +980,7 @@
    "status_text": "Target hit",
    "symbol_nse": "BSE",
    "cmp": 4038.0,
-   "cmp_time": "2026-12-16T19:46:47.843371+05:30"
+   "cmp_time": "2026-12-17T03:44:42.610457+05:30"
   },
   {
    "name": "CASTROLIND",
@@ -1015,7 +1015,7 @@
    "status_text": "Stop loss hit",
    "symbol_nse": "CASTROLIND",
    "cmp": 192.49,
-   "cmp_time": "2026-12-16T19:46:47.843371+05:30"
+   "cmp_time": "2026-12-17T03:44:42.610457+05:30"
   },
   {
    "name": "ZENSARTECH",
@@ -1050,7 +1050,7 @@
    "status_text": "Stop loss hit",
    "symbol_nse": "ZENSARTECH",
    "cmp": 554.5,
-   "cmp_time": "2026-12-16T19:46:47.843371+05:30"
+   "cmp_time": "2026-12-17T03:44:42.610457+05:30"
   }
  ]
 }
