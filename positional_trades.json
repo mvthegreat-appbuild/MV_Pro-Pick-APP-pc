@@ -1,7 +1,115 @@
 {
- "updated": "2026-12-15T07:40:57.189190+00:00",
+ "updated": "2026-12-16T03:12:33.818679+00:00",
  "channel": "stockpro_online",
  "trades": [
+  {
+   "name": "BHARAT FORGE",
+   "symbol": "",
+   "side": "BUY",
+   "entry": "1986",
+   "sl": "1962",
+   "targets": [
+    "1993",
+    "1996",
+    "2001",
+    "2006",
+    "2011",
+    "2016",
+    "2021"
+   ],
+   "target_note": "points from entry",
+   "period": "Hold few weeks",
+   "check_levels": false,
+   "id": 138249,
+   "date": "2026-12-15T09:34:50+00:00",
+   "link": "https://t.me/stockpro_online/138249",
+   "seen_high": null,
+   "seen_low": null,
+   "seen_close": null,
+   "targets_hit": 0,
+   "entry_time": null,
+   "hit_time": null,
+   "sl_time": null,
+   "realised_pct": null,
+   "pnl_pct": null,
+   "upside_left_pct": 0.91,
+   "to_entry_pct": 0.56,
+   "status": "waiting",
+   "status_text": "Waiting for entry",
+   "symbol_nse": "BHARATFORG",
+   "cmp": 1975.0,
+   "cmp_time": "2026-12-16T08:40:59.421578+05:30"
+  },
+  {
+   "name": "PGEL",
+   "symbol": "",
+   "side": "BUY",
+   "entry": "576",
+   "sl": "565",
+   "targets": [
+    "581",
+    "586",
+    "591",
+    "596"
+   ],
+   "target_note": "points from entry",
+   "period": "Hold few weeks",
+   "check_levels": false,
+   "id": 138243,
+   "date": "2026-12-15T09:09:06+00:00",
+   "link": "https://t.me/stockpro_online/138243",
+   "seen_high": null,
+   "seen_low": null,
+   "seen_close": null,
+   "targets_hit": 0,
+   "entry_time": null,
+   "hit_time": null,
+   "sl_time": null,
+   "realised_pct": null,
+   "pnl_pct": null,
+   "upside_left_pct": 1.93,
+   "to_entry_pct": 1.05,
+   "status": "waiting",
+   "status_text": "Waiting for entry",
+   "symbol_nse": "PGEL",
+   "cmp": 570.0,
+   "cmp_time": "2026-12-16T08:40:59.421578+05:30"
+  },
+  {
+   "name": "PGEL",
+   "symbol": "",
+   "side": "BUY",
+   "entry": "576",
+   "sl": "565",
+   "targets": [
+    "581",
+    "586",
+    "591",
+    "596"
+   ],
+   "target_note": "points from entry",
+   "period": "Hold few weeks",
+   "check_levels": false,
+   "id": 138242,
+   "date": "2026-12-15T09:09:03+00:00",
+   "link": "https://t.me/stockpro_online/138242",
+   "seen_high": null,
+   "seen_low": null,
+   "seen_close": null,
+   "targets_hit": 0,
+   "entry_time": null,
+   "hit_time": null,
+   "sl_time": null,
+   "realised_pct": null,
+   "pnl_pct": null,
+   "upside_left_pct": 1.93,
+   "to_entry_pct": 1.05,
+   "status": "waiting",
+   "status_text": "Waiting for entry",
+   "symbol_nse": "PGEL",
+   "cmp": 570.0,
+   "cmp_time": "2026-12-16T08:40:59.421578+05:30"
+  },
   {
    "name": "ADFFOODS",
    "symbol": "",
@@ -30,13 +138,13 @@
    "sl_time": null,
    "realised_pct": null,
    "pnl_pct": null,
-   "upside_left_pct": 4.32,
-   "to_entry_pct": 2.43,
+   "upside_left_pct": 4.56,
+   "to_entry_pct": 2.66,
    "status": "waiting",
    "status_text": "Waiting for entry",
    "symbol_nse": "ADFFOODS",
-   "cmp": 263.6,
-   "cmp_time": "2026-12-15T13:09:32.542350+05:30"
+   "cmp": 263.01,
+   "cmp_time": "2026-12-16T08:40:59.421578+05:30"
   },
   {
    "name": "ASTER DM",
@@ -64,14 +172,14 @@
    "hit_time": null,
    "sl_time": null,
    "realised_pct": null,
-   "pnl_pct": 1.58,
-   "upside_left_pct": 2.3,
+   "pnl_pct": 1.78,
+   "upside_left_pct": 2.11,
    "to_entry_pct": null,
    "status": "active",
    "status_text": "Active",
    "symbol_nse": "ASTERDM",
-   "cmp": 855.3,
-   "cmp_time": "2026-12-15T13:09:32.542350+05:30"
+   "cmp": 856.95,
+   "cmp_time": "2026-12-16T08:40:59.421578+05:30"
   },
   {
    "name": "WELSPUN Living",
@@ -101,13 +209,13 @@
    "sl_time": null,
    "realised_pct": null,
    "pnl_pct": null,
-   "upside_left_pct": 10.88,
-   "to_entry_pct": 4.28,
+   "upside_left_pct": 9.72,
+   "to_entry_pct": 3.18,
    "status": "waiting",
    "status_text": "Waiting for entry",
    "symbol_nse": "WELSPUNLIV",
-   "cmp": 287.7,
-   "cmp_time": "2026-12-15T13:09:32.542350+05:30"
+   "cmp": 290.75,
+   "cmp_time": "2026-12-16T08:40:59.421578+05:30"
   },
   {
    "name": "NAVIN FLUORINE",
@@ -132,19 +240,19 @@
    "seen_high": 11726.0,
    "seen_low": 11726.0,
    "seen_close": 11726.0,
-   "targets_hit": 0,
+   "targets_hit": 2,
    "entry_time": "2026-12-14T15:43:29.275198+05:30",
-   "hit_time": null,
+   "hit_time": "2026-12-15",
    "sl_time": null,
-   "realised_pct": null,
-   "pnl_pct": 0.68,
-   "upside_left_pct": 0.17,
+   "realised_pct": 1.28,
+   "pnl_pct": null,
+   "upside_left_pct": 1.14,
    "to_entry_pct": null,
-   "status": "active",
-   "status_text": "Active",
+   "status": "target",
+   "status_text": "T2 hit",
    "symbol_nse": "NAVINFLUOR",
-   "cmp": 11790.0,
-   "cmp_time": "2026-12-15T13:09:32.542350+05:30"
+   "cmp": 11776.0,
+   "cmp_time": "2026-12-16T08:40:59.421578+05:30"
   },
   {
    "name": "CDSL",
@@ -173,7 +281,7 @@
    "status_text": "Check levels",
    "symbol_nse": "CDSL",
    "cmp": 1418.0,
-   "cmp_time": "2026-12-15T13:09:32.542350+05:30"
+   "cmp_time": "2026-12-16T08:40:59.421578+05:30"
   },
   {
    "name": "TATA COMMUNICATION",
@@ -198,19 +306,19 @@
    "seen_high": 1866.7,
    "seen_low": 1866.7,
    "seen_close": 1866.7,
-   "targets_hit": 0,
+   "targets_hit": 2,
    "entry_time": "2026-12-14T15:43:29.275198+05:30",
-   "hit_time": null,
+   "hit_time": "2026-12-15",
    "sl_time": null,
-   "realised_pct": null,
-   "pnl_pct": 0.83,
-   "upside_left_pct": 2.46,
+   "realised_pct": 4.68,
+   "pnl_pct": null,
+   "upside_left_pct": 5.6,
    "to_entry_pct": null,
-   "status": "active",
-   "status_text": "Active",
+   "status": "target",
+   "status_text": "T2 hit",
    "symbol_nse": "TATACOMM",
-   "cmp": 1830.0,
-   "cmp_time": "2026-12-15T13:09:32.542350+05:30"
+   "cmp": 1823.0,
+   "cmp_time": "2026-12-16T08:40:59.421578+05:30"
   },
   {
    "name": "RBL Bank",
@@ -236,18 +344,18 @@
    "seen_low": 415.1,
    "seen_close": 415.1,
    "targets_hit": 0,
-   "entry_time": null,
+   "entry_time": "2026-12-15",
    "hit_time": null,
    "sl_time": null,
    "realised_pct": null,
-   "pnl_pct": null,
-   "upside_left_pct": 2.63,
-   "to_entry_pct": 1.91,
-   "status": "waiting",
-   "status_text": "Waiting for entry",
+   "pnl_pct": -1.3,
+   "upside_left_pct": 2.04,
+   "to_entry_pct": null,
+   "status": "active",
+   "status_text": "Active",
    "symbol_nse": "RBLBANK",
-   "cmp": 414.1,
-   "cmp_time": "2026-12-15T13:09:32.542350+05:30"
+   "cmp": 416.5,
+   "cmp_time": "2026-12-16T08:40:59.421578+05:30"
   },
   {
    "name": "BAJAJ Finserv",
@@ -273,18 +381,18 @@
    "seen_low": 1890.9,
    "seen_close": 1890.9,
    "targets_hit": 0,
-   "entry_time": null,
+   "entry_time": "2026-12-15",
    "hit_time": null,
    "sl_time": null,
    "realised_pct": null,
-   "pnl_pct": null,
-   "upside_left_pct": 1.82,
-   "to_entry_pct": 1.03,
-   "status": "waiting",
-   "status_text": "Waiting for entry",
+   "pnl_pct": -0.29,
+   "upside_left_pct": 1.08,
+   "to_entry_pct": null,
+   "status": "active",
+   "status_text": "Active",
    "symbol_nse": "BAJAJFINSV",
-   "cmp": 1885.6,
-   "cmp_time": "2026-12-15T13:09:32.542350+05:30"
+   "cmp": 1899.5,
+   "cmp_time": "2026-12-16T08:40:59.421578+05:30"
   },
   {
    "name": "ALEMBIC PHARMA",
@@ -309,18 +417,18 @@
    "seen_low": 1095.2,
    "seen_close": 1095.2,
    "targets_hit": 0,
-   "entry_time": null,
+   "entry_time": "2026-12-15",
    "hit_time": null,
    "sl_time": null,
    "realised_pct": null,
-   "pnl_pct": null,
-   "upside_left_pct": 4.58,
-   "to_entry_pct": 1.82,
-   "status": "waiting",
-   "status_text": "Waiting for entry",
+   "pnl_pct": -0.63,
+   "upside_left_pct": 3.37,
+   "to_entry_pct": null,
+   "status": "active",
+   "status_text": "Active",
    "symbol_nse": "APLLTD",
-   "cmp": 1085.3,
-   "cmp_time": "2026-12-15T13:09:32.542350+05:30"
+   "cmp": 1098.0,
+   "cmp_time": "2026-12-16T08:40:59.421578+05:30"
   },
   {
    "name": "ALEMBIC PHARMA",
@@ -345,18 +453,18 @@
    "seen_low": 1095.2,
    "seen_close": 1095.2,
    "targets_hit": 0,
-   "entry_time": null,
+   "entry_time": "2026-12-15",
    "hit_time": null,
    "sl_time": null,
    "realised_pct": null,
-   "pnl_pct": null,
-   "upside_left_pct": 4.58,
-   "to_entry_pct": 1.82,
-   "status": "waiting",
-   "status_text": "Waiting for entry",
+   "pnl_pct": -0.63,
+   "upside_left_pct": 3.37,
+   "to_entry_pct": null,
+   "status": "active",
+   "status_text": "Active",
    "symbol_nse": "APLLTD",
-   "cmp": 1085.3,
-   "cmp_time": "2026-12-15T13:09:32.542350+05:30"
+   "cmp": 1098.0,
+   "cmp_time": "2026-12-16T08:40:59.421578+05:30"
   },
   {
    "name": "WAAREE Energy",
@@ -382,18 +490,18 @@
    "seen_low": 2376.0,
    "seen_close": 2376.0,
    "targets_hit": 0,
-   "entry_time": null,
+   "entry_time": "2026-12-15",
    "hit_time": null,
-   "sl_time": null,
-   "realised_pct": null,
+   "sl_time": "2026-12-15",
+   "realised_pct": -1.88,
    "pnl_pct": null,
-   "upside_left_pct": 2.3,
-   "to_entry_pct": 1.45,
-   "status": "waiting",
-   "status_text": "Waiting for entry",
+   "upside_left_pct": 2.9,
+   "to_entry_pct": null,
+   "status": "sl",
+   "status_text": "Stop loss hit",
    "symbol_nse": "WAAREEENER",
-   "cmp": 2360.7,
-   "cmp_time": "2026-12-15T13:09:32.542350+05:30"
+   "cmp": 2347.0,
+   "cmp_time": "2026-12-16T08:40:59.421578+05:30"
   },
   {
    "name": "TVS MOTOR",
@@ -418,19 +526,19 @@
    "seen_high": null,
    "seen_low": null,
    "seen_close": null,
-   "targets_hit": 2,
-   "entry_time": "2026-12-15T13:09:32.542350+05:30",
-   "hit_time": "2026-12-15T13:09:32.542350+05:30",
+   "targets_hit": 4,
+   "entry_time": "2026-12-15",
+   "hit_time": "2026-12-15",
    "sl_time": null,
-   "realised_pct": 0.9,
+   "realised_pct": 1.8,
    "pnl_pct": null,
-   "upside_left_pct": 0.09,
+   "upside_left_pct": 1.76,
    "to_entry_pct": null,
    "status": "target",
-   "status_text": "T2 hit",
+   "status_text": "T4 hit",
    "symbol_nse": "TVSMOTOR",
-   "cmp": 4510.0,
-   "cmp_time": "2026-12-15T13:09:32.542350+05:30"
+   "cmp": 4475.2,
+   "cmp_time": "2026-12-16T08:40:59.421578+05:30"
   },
   {
    "name": "SYMBIOTEC",
@@ -459,13 +567,13 @@
    "sl_time": null,
    "realised_pct": 5.26,
    "pnl_pct": null,
-   "upside_left_pct": 5.28,
+   "upside_left_pct": 0.92,
    "to_entry_pct": null,
    "status": "target",
    "status_text": "T2 hit",
    "symbol_nse": "SYMBIOTEC",
-   "cmp": 1662.3,
-   "cmp_time": "2026-12-15T13:09:32.542350+05:30"
+   "cmp": 1734.1,
+   "cmp_time": "2026-12-16T08:40:59.421578+05:30"
   },
   {
    "name": "HPL ELECTRICAL",
@@ -494,13 +602,13 @@
    "sl_time": null,
    "realised_pct": null,
    "pnl_pct": null,
-   "upside_left_pct": 18.29,
-   "to_entry_pct": 11.79,
+   "upside_left_pct": 19.64,
+   "to_entry_pct": 13.07,
    "status": "waiting",
    "status_text": "Waiting for entry",
    "symbol_nse": "HPL",
-   "cmp": 292.5,
-   "cmp_time": "2026-12-15T13:09:32.542350+05:30"
+   "cmp": 289.2,
+   "cmp_time": "2026-12-16T08:40:59.421578+05:30"
   },
   {
    "name": "CARBORUNDUM",
@@ -557,8 +665,8 @@
    "status": "target",
    "status_text": "All targets hit",
    "symbol_nse": "SWIGGY",
-   "cmp": 213.91,
-   "cmp_time": "2026-12-15T13:09:32.542350+05:30"
+   "cmp": 216.02,
+   "cmp_time": "2026-12-16T08:40:59.421578+05:30"
   },
   {
    "name": "PIDILITE",
@@ -612,13 +720,13 @@
    "sl_time": null,
    "realised_pct": 4.64,
    "pnl_pct": null,
-   "upside_left_pct": 6.85,
+   "upside_left_pct": 9.88,
    "to_entry_pct": null,
    "status": "target",
    "status_text": "T2 hit",
    "symbol_nse": "MEDPLUS",
-   "cmp": 642.05,
-   "cmp_time": "2026-12-15T13:09:32.542350+05:30"
+   "cmp": 624.3,
+   "cmp_time": "2026-12-16T08:40:59.421578+05:30"
   },
   {
    "name": "ENRIN",
@@ -650,13 +758,13 @@
    "sl_time": null,
    "realised_pct": null,
    "pnl_pct": null,
-   "upside_left_pct": 2.66,
-   "to_entry_pct": 2.07,
+   "upside_left_pct": 2.35,
+   "to_entry_pct": 1.76,
    "status": "waiting",
    "status_text": "Waiting for entry",
    "symbol_nse": "ENRIN",
-   "cmp": 3399.5,
-   "cmp_time": "2026-12-15T13:09:32.542350+05:30"
+   "cmp": 3410.0,
+   "cmp_time": "2026-12-16T08:40:59.421578+05:30"
   },
   {
    "name": "TRIDENT LTD",
@@ -685,14 +793,14 @@
    "hit_time": null,
    "sl_time": null,
    "realised_pct": null,
-   "pnl_pct": -2.56,
-   "upside_left_pct": 14.03,
+   "pnl_pct": -2.63,
+   "upside_left_pct": 14.11,
    "to_entry_pct": null,
    "status": "active",
    "status_text": "Active",
    "symbol_nse": "TRIDENT",
-   "cmp": 26.31,
-   "cmp_time": "2026-12-15T13:09:32.542350+05:30"
+   "cmp": 26.29,
+   "cmp_time": "2026-12-16T08:40:59.421578+05:30"
   },
   {
    "name": "Arvind LTD",
@@ -720,14 +828,14 @@
    "hit_time": null,
    "sl_time": null,
    "realised_pct": null,
-   "pnl_pct": 1.65,
-   "upside_left_pct": 1.99,
+   "pnl_pct": 1.37,
+   "upside_left_pct": 2.27,
    "to_entry_pct": null,
    "status": "active",
    "status_text": "Active",
    "symbol_nse": "ARVIND",
-   "cmp": 554.0,
-   "cmp_time": "2026-12-15T13:09:32.542350+05:30"
+   "cmp": 552.45,
+   "cmp_time": "2026-12-16T08:40:59.421578+05:30"
   },
   {
    "name": "GODREJ PROP",
@@ -757,13 +865,13 @@
    "sl_time": null,
    "realised_pct": 2.13,
    "pnl_pct": null,
-   "upside_left_pct": 2.3,
+   "upside_left_pct": 1.25,
    "to_entry_pct": null,
    "status": "target",
    "status_text": "T4 hit",
    "symbol_nse": "GODREJPROP",
-   "cmp": 1888.5,
-   "cmp_time": "2026-12-15T13:09:32.542350+05:30"
+   "cmp": 1908.1,
+   "cmp_time": "2026-12-16T08:40:59.421578+05:30"
   },
   {
    "name": "GARDEN REACH",
@@ -789,16 +897,16 @@
    "targets_hit": 0,
    "entry_time": "2026-12-10",
    "hit_time": null,
-   "sl_time": null,
-   "realised_pct": null,
-   "pnl_pct": -5.22,
-   "upside_left_pct": 8.75,
+   "sl_time": "2026-12-15",
+   "realised_pct": -5.7,
+   "pnl_pct": null,
+   "upside_left_pct": 8.62,
    "to_entry_pct": null,
-   "status": "active",
-   "status_text": "Active",
+   "status": "sl",
+   "status_text": "Stop loss hit",
    "symbol_nse": "GRSE",
-   "cmp": 2161.0,
-   "cmp_time": "2026-12-15T13:09:32.542350+05:30"
+   "cmp": 2163.5,
+   "cmp_time": "2026-12-16T08:40:59.421578+05:30"
   },
   {
    "name": "SHANTHI GEARS",
@@ -847,13 +955,13 @@
    "sl_time": null,
    "realised_pct": 9.59,
    "pnl_pct": null,
-   "upside_left_pct": 13.97,
+   "upside_left_pct": 13.77,
    "to_entry_pct": null,
    "status": "target",
    "status_text": "T2 hit",
    "symbol_nse": "IVALUE",
-   "cmp": 298.32,
-   "cmp_time": "2026-12-15T13:09:32.542350+05:30"
+   "cmp": 298.85,
+   "cmp_time": "2026-12-16T08:40:59.421578+05:30"
   },
   {
    "name": "APAR IND",
@@ -910,8 +1018,8 @@
    "status": "target",
    "status_text": "All targets hit",
    "symbol_nse": "AURIONPRO",
-   "cmp": 649.0,
-   "cmp_time": "2026-12-15T13:09:32.542350+05:30"
+   "cmp": 633.85,
+   "cmp_time": "2026-12-16T08:40:59.421578+05:30"
   },
   {
    "name": "REDINGTON",
@@ -940,13 +1048,13 @@
    "sl_time": null,
    "realised_pct": null,
    "pnl_pct": null,
-   "upside_left_pct": 8.5,
-   "to_entry_pct": 5.63,
+   "upside_left_pct": 10.57,
+   "to_entry_pct": 7.64,
    "status": "waiting",
    "status_text": "Waiting for entry",
    "symbol_nse": "REDINGTON",
-   "cmp": 313.35,
-   "cmp_time": "2026-12-15T13:09:32.542350+05:30"
+   "cmp": 307.5,
+   "cmp_time": "2026-12-16T08:40:59.421578+05:30"
   },
   {
    "name": "GALAXY SIRFECTANT",
@@ -995,13 +1103,13 @@
    "sl_time": null,
    "realised_pct": null,
    "pnl_pct": null,
-   "upside_left_pct": 23.54,
-   "to_entry_pct": 9.42,
+   "upside_left_pct": 18.0,
+   "to_entry_pct": 4.52,
    "status": "waiting",
    "status_text": "Waiting for entry",
    "symbol_nse": "SYNCOMF",
-   "cmp": 28.33,
-   "cmp_time": "2026-12-15T13:09:32.542350+05:30"
+   "cmp": 29.66,
+   "cmp_time": "2026-12-16T08:40:59.421578+05:30"
   },
   {
    "name": "JIO PLATFORM",
@@ -1049,14 +1157,14 @@
    "hit_time": null,
    "sl_time": null,
    "realised_pct": null,
-   "pnl_pct": -5.9,
-   "upside_left_pct": 10.8,
+   "pnl_pct": -7.87,
+   "upside_left_pct": 13.17,
    "to_entry_pct": null,
    "status": "active",
    "status_text": "Active",
    "symbol_nse": "SIGMAADV",
-   "cmp": 992.8,
-   "cmp_time": "2026-12-15T13:09:32.542350+05:30"
+   "cmp": 972.0,
+   "cmp_time": "2026-12-16T08:40:59.421578+05:30"
   },
   {
    "name": "PARAS DEFENCE",
@@ -1082,16 +1190,16 @@
    "targets_hit": 0,
    "entry_time": "2026-12-07",
    "hit_time": null,
-   "sl_time": null,
-   "realised_pct": null,
-   "pnl_pct": -6.85,
-   "upside_left_pct": 10.1,
+   "sl_time": "2026-12-15",
+   "realised_pct": -7.05,
+   "pnl_pct": null,
+   "upside_left_pct": 10.8,
    "to_entry_pct": null,
-   "status": "active",
-   "status_text": "Active",
+   "status": "sl",
+   "status_text": "Stop loss hit",
    "symbol_nse": "PARAS",
-   "cmp": 1453.2,
-   "cmp_time": "2026-12-15T13:09:32.542350+05:30"
+   "cmp": 1444.0,
+   "cmp_time": "2026-12-16T08:40:59.421578+05:30"
   },
   {
    "name": "MAHANADI COAL",
@@ -1120,13 +1228,13 @@
    "sl_time": null,
    "realised_pct": null,
    "pnl_pct": null,
-   "upside_left_pct": 10.67,
-   "to_entry_pct": 6.85,
+   "upside_left_pct": 10.69,
+   "to_entry_pct": 6.87,
    "status": "missed",
    "status_text": "Entry not triggered",
    "symbol_nse": "MAHACOAL",
-   "cmp": 131.02,
-   "cmp_time": "2026-12-15T13:09:32.542350+05:30"
+   "cmp": 131.0,
+   "cmp_time": "2026-12-16T08:40:59.421578+05:30"
   },
   {
    "name": "HAPPIEST MIND",
@@ -1155,13 +1263,13 @@
    "sl_time": null,
    "realised_pct": null,
    "pnl_pct": null,
-   "upside_left_pct": 10.81,
-   "to_entry_pct": 6.45,
+   "upside_left_pct": 11.94,
+   "to_entry_pct": 7.53,
    "status": "missed",
    "status_text": "Entry not triggered",
    "symbol_nse": "HAPPSTMNDS",
-   "cmp": 297.8,
-   "cmp_time": "2026-12-15T13:09:32.542350+05:30"
+   "cmp": 294.8,
+   "cmp_time": "2026-12-16T08:40:59.421578+05:30"
   },
   {
    "name": "COHANCE",
@@ -1190,13 +1298,13 @@
    "sl_time": null,
    "realised_pct": 10.58,
    "pnl_pct": null,
-   "upside_left_pct": 11.75,
+   "upside_left_pct": 10.33,
    "to_entry_pct": null,
    "status": "target",
    "status_text": "T3 hit",
    "symbol_nse": "COHANCE",
-   "cmp": 536.9,
-   "cmp_time": "2026-12-15T13:09:32.542350+05:30"
+   "cmp": 543.8,
+   "cmp_time": "2026-12-16T08:40:59.421578+05:30"
   },
   {
    "name": "BOSCH",
@@ -1231,8 +1339,8 @@
    "status": "target",
    "status_text": "All targets hit",
    "symbol_nse": "BOSCHLTD",
-   "cmp": 58190.0,
-   "cmp_time": "2026-12-15T13:09:32.542350+05:30"
+   "cmp": 58000.0,
+   "cmp_time": "2026-12-16T08:40:59.421578+05:30"
   },
   {
    "name": "SBI LIFE",
@@ -1263,13 +1371,13 @@
    "sl_time": null,
    "realised_pct": null,
    "pnl_pct": null,
-   "upside_left_pct": 6.21,
-   "to_entry_pct": 5.66,
+   "upside_left_pct": 5.9,
+   "to_entry_pct": 5.35,
    "status": "missed",
    "status_text": "Entry not triggered",
    "symbol_nse": "SBILIFE",
-   "cmp": 1807.7,
-   "cmp_time": "2026-12-15T13:09:32.542350+05:30"
+   "cmp": 1813.0,
+   "cmp_time": "2026-12-16T08:40:59.421578+05:30"
   },
   {
    "name": "IDEA FORGE",
@@ -1298,13 +1406,13 @@
    "sl_time": null,
    "realised_pct": 5.59,
    "pnl_pct": null,
-   "upside_left_pct": 17.95,
+   "upside_left_pct": 17.47,
    "to_entry_pct": null,
    "status": "target",
    "status_text": "T2 hit",
    "symbol_nse": "IDEAFORGE",
-   "cmp": 826.6,
-   "cmp_time": "2026-12-15T13:09:32.542350+05:30"
+   "cmp": 830.0,
+   "cmp_time": "2026-12-16T08:40:59.421578+05:30"
   },
   {
    "name": "ASIAN PAINTS",
@@ -1334,13 +1442,13 @@
    "sl_time": null,
    "realised_pct": 0.58,
    "pnl_pct": null,
-   "upside_left_pct": 0.38,
+   "upside_left_pct": 0.53,
    "to_entry_pct": null,
    "status": "target",
    "status_text": "T1 hit",
    "symbol_nse": "ASIANPAINT",
-   "cmp": 2615.0,
-   "cmp_time": "2026-12-15T13:09:32.542350+05:30"
+   "cmp": 2611.2,
+   "cmp_time": "2026-12-16T08:40:59.421578+05:30"
   },
   {
    "name": "ENRIN",
@@ -1376,8 +1484,8 @@
    "status": "target",
    "status_text": "All targets hit",
    "symbol_nse": "ENRIN",
-   "cmp": 3399.5,
-   "cmp_time": "2026-12-15T13:09:32.542350+05:30"
+   "cmp": 3410.0,
+   "cmp_time": "2026-12-16T08:40:59.421578+05:30"
   },
   {
    "name": "SUPRIYA LIFE SCIENCES",
@@ -1406,13 +1514,13 @@
    "sl_time": null,
    "realised_pct": 9.02,
    "pnl_pct": null,
-   "upside_left_pct": 7.33,
+   "upside_left_pct": 7.14,
    "to_entry_pct": null,
    "status": "target",
    "status_text": "T2 hit",
    "symbol_nse": "SUPRIYA",
-   "cmp": 698.75,
-   "cmp_time": "2026-12-15T13:09:32.542350+05:30"
+   "cmp": 700.0,
+   "cmp_time": "2026-12-16T08:40:59.421578+05:30"
   },
   {
    "name": "DATA PATTERN",
@@ -1473,8 +1581,8 @@
    "status": "target",
    "status_text": "All targets hit",
    "symbol_nse": "PIIND",
-   "cmp": 1350.8,
-   "cmp_time": "2026-12-15T13:09:32.542350+05:30"
+   "cmp": 1363.6,
+   "cmp_time": "2026-12-16T08:40:59.421578+05:30"
   },
   {
    "name": "TECHM",
@@ -1503,13 +1611,13 @@
    "sl_time": null,
    "realised_pct": 0.54,
    "pnl_pct": null,
-   "upside_left_pct": 91.06,
+   "upside_left_pct": 93.56,
    "to_entry_pct": null,
    "status": "target",
    "status_text": "T1 hit",
    "symbol_nse": "TECHM",
-   "cmp": 970.9,
-   "cmp_time": "2026-12-15T13:09:32.542350+05:30"
+   "cmp": 958.35,
+   "cmp_time": "2026-12-16T08:40:59.421578+05:30"
   },
   {
    "name": "PERSISTENT",
@@ -1543,13 +1651,13 @@
    "sl_time": "2026-11-26T12:06:13.271035+05:30",
    "realised_pct": -0.64,
    "pnl_pct": null,
-   "upside_left_pct": -1.39,
+   "upside_left_pct": -1.66,
    "to_entry_pct": null,
    "status": "sl",
    "status_text": "Stop loss hit",
    "symbol_nse": "PERSISTENT",
-   "cmp": 6388.5,
-   "cmp_time": "2026-12-15T13:09:32.542350+05:30"
+   "cmp": 6406.5,
+   "cmp_time": "2026-12-16T08:40:59.421578+05:30"
   },
   {
    "name": "JWL",
@@ -1578,13 +1686,13 @@
    "sl_time": null,
    "realised_pct": null,
    "pnl_pct": null,
-   "upside_left_pct": 25.13,
-   "to_entry_pct": 19.62,
+   "upside_left_pct": 25.57,
+   "to_entry_pct": 20.04,
    "status": "missed",
    "status_text": "Entry not triggered",
    "symbol_nse": "JWL",
-   "cmp": 199.8,
-   "cmp_time": "2026-12-15T13:09:32.542350+05:30"
+   "cmp": 199.1,
+   "cmp_time": "2026-12-16T08:40:59.421578+05:30"
   },
   {
    "name": "JSW INFRA",
@@ -1613,13 +1721,13 @@
    "sl_time": "2026-12-09",
    "realised_pct": -5.03,
    "pnl_pct": null,
-   "upside_left_pct": 17.81,
+   "upside_left_pct": 17.67,
    "to_entry_pct": null,
    "status": "sl",
    "status_text": "Stop loss hit",
    "symbol_nse": "JSWINFRA",
-   "cmp": 318.3,
-   "cmp_time": "2026-12-15T13:09:32.542350+05:30"
+   "cmp": 318.7,
+   "cmp_time": "2026-12-16T08:40:59.421578+05:30"
   },
   {
    "name": "THOMAS COOK",
@@ -1646,14 +1754,14 @@
    "hit_time": null,
    "sl_time": null,
    "realised_pct": null,
-   "pnl_pct": -1.94,
-   "upside_left_pct": 9.27,
+   "pnl_pct": -2.86,
+   "upside_left_pct": 10.29,
    "to_entry_pct": null,
    "status": "active",
    "status_text": "Active",
    "symbol_nse": "THOMASCOOK",
-   "cmp": 137.28,
-   "cmp_time": "2026-12-15T13:09:32.542350+05:30"
+   "cmp": 136.0,
+   "cmp_time": "2026-12-16T08:40:59.421578+05:30"
   },
   {
    "name": "PNB HOUSING Finance",
@@ -1683,13 +1791,13 @@
    "sl_time": null,
    "realised_pct": null,
    "pnl_pct": null,
-   "upside_left_pct": 9.03,
-   "to_entry_pct": 8.41,
+   "upside_left_pct": 9.93,
+   "to_entry_pct": 9.31,
    "status": "missed",
    "status_text": "Entry not triggered",
    "symbol_nse": "PNBHOUSING",
-   "cmp": 1131.8,
-   "cmp_time": "2026-12-15T13:09:32.542350+05:30"
+   "cmp": 1122.5,
+   "cmp_time": "2026-12-16T08:40:59.421578+05:30"
   },
   {
    "name": "BRIGADE ENT",
@@ -1717,14 +1825,14 @@
    "hit_time": null,
    "sl_time": null,
    "realised_pct": null,
-   "pnl_pct": -5.34,
-   "upside_left_pct": 19.08,
+   "pnl_pct": -4.83,
+   "upside_left_pct": 18.44,
    "to_entry_pct": null,
    "status": "active",
    "status_text": "Active",
    "symbol_nse": "BRIGADE",
-   "cmp": 587.85,
-   "cmp_time": "2026-12-15T13:09:32.542350+05:30"
+   "cmp": 591.0,
+   "cmp_time": "2026-12-16T08:40:59.421578+05:30"
   },
   {
    "name": "RR KABEL",
@@ -1754,13 +1862,13 @@
    "sl_time": "2026-11-25",
    "realised_pct": -4.84,
    "pnl_pct": null,
-   "upside_left_pct": 17.46,
+   "upside_left_pct": 18.38,
    "to_entry_pct": null,
    "status": "sl",
    "status_text": "Stop loss hit",
    "symbol_nse": "RRKABEL",
-   "cmp": 1617.6,
-   "cmp_time": "2026-12-15T13:09:32.542350+05:30"
+   "cmp": 1605.0,
+   "cmp_time": "2026-12-16T08:40:59.421578+05:30"
   },
   {
    "name": "MPHASIS",
@@ -1794,8 +1902,8 @@
    "status": "target",
    "status_text": "All targets hit",
    "symbol_nse": "MPHASIS",
-   "cmp": 2519.5,
-   "cmp_time": "2026-12-15T13:09:32.542350+05:30"
+   "cmp": 2524.8,
+   "cmp_time": "2026-12-16T08:40:59.421578+05:30"
   },
   {
    "name": "CUMMINS",
@@ -1849,13 +1957,13 @@
    "sl_time": null,
    "realised_pct": 0.9,
    "pnl_pct": null,
-   "upside_left_pct": 9.02,
+   "upside_left_pct": 7.23,
    "to_entry_pct": null,
    "status": "target",
    "status_text": "T1 hit",
    "symbol_nse": "CROMPTON",
-   "cmp": 207.76,
-   "cmp_time": "2026-12-15T13:09:32.542350+05:30"
+   "cmp": 211.22,
+   "cmp_time": "2026-12-16T08:40:59.421578+05:30"
   },
   {
    "name": "TATA tech",
@@ -1883,13 +1991,13 @@
    "sl_time": "2026-11-25",
    "realised_pct": -5.74,
    "pnl_pct": null,
-   "upside_left_pct": 6.01,
+   "upside_left_pct": 7.61,
    "to_entry_pct": null,
    "status": "sl",
    "status_text": "Stop loss hit",
    "symbol_nse": "TATATECH",
-   "cmp": 707.5,
-   "cmp_time": "2026-12-15T13:09:32.542350+05:30"
+   "cmp": 696.95,
+   "cmp_time": "2026-12-16T08:40:59.421578+05:30"
   },
   {
    "name": "INFY",
@@ -1924,8 +2032,8 @@
    "status": "target",
    "status_text": "All targets hit",
    "symbol_nse": "INFY",
-   "cmp": 1181.3,
-   "cmp_time": "2026-12-15T13:09:32.542350+05:30"
+   "cmp": 1164.1,
+   "cmp_time": "2026-12-16T08:40:59.421578+05:30"
   },
   {
    "name": "CAMS",
@@ -1955,13 +2063,13 @@
    "sl_time": null,
    "realised_pct": 2.08,
    "pnl_pct": null,
-   "upside_left_pct": -0.94,
+   "upside_left_pct": -1.37,
    "to_entry_pct": null,
    "status": "target",
    "status_text": "T3 hit",
    "symbol_nse": "CAMS",
-   "cmp": 747.0,
-   "cmp_time": "2026-12-15T13:09:32.542350+05:30"
+   "cmp": 750.3,
+   "cmp_time": "2026-12-16T08:40:59.421578+05:30"
   },
   {
    "name": "PAYTM",
@@ -1998,8 +2106,8 @@
    "status": "target",
    "status_text": "All targets hit",
    "symbol_nse": "PAYTM",
-   "cmp": 1652.6,
-   "cmp_time": "2026-12-15T13:09:32.542350+05:30"
+   "cmp": 1649.0,
+   "cmp_time": "2026-12-16T08:40:59.421578+05:30"
   },
   {
    "name": "JK BANK",
@@ -2032,8 +2140,8 @@
    "status": "target",
    "status_text": "All targets hit",
    "symbol_nse": "J&KBANK",
-   "cmp": 142.63,
-   "cmp_time": "2026-12-15T13:09:32.542350+05:30"
+   "cmp": 142.51,
+   "cmp_time": "2026-12-16T08:40:59.421578+05:30"
   },
   {
    "name": "SUN TV",
@@ -2062,13 +2170,13 @@
    "sl_time": "2026-11-25",
    "realised_pct": -7.8,
    "pnl_pct": null,
-   "upside_left_pct": 25.16,
+   "upside_left_pct": 25.65,
    "to_entry_pct": null,
    "status": "sl",
    "status_text": "Stop loss hit",
    "symbol_nse": "SUNTV",
-   "cmp": 583.25,
-   "cmp_time": "2026-12-15T13:09:32.542350+05:30"
+   "cmp": 581.0,
+   "cmp_time": "2026-12-16T08:40:59.421578+05:30"
   },
   {
    "name": "HAVELLS",
@@ -2102,8 +2210,8 @@
    "status": "target",
    "status_text": "All targets hit",
    "symbol_nse": "HAVELLS",
-   "cmp": 1097.0,
-   "cmp_time": "2026-12-15T13:09:32.542350+05:30"
+   "cmp": 1093.4,
+   "cmp_time": "2026-12-16T08:40:59.421578+05:30"
   },
   {
    "name": "BOSCH",
@@ -2133,13 +2241,13 @@
    "sl_time": null,
    "realised_pct": 0.2,
    "pnl_pct": null,
-   "upside_left_pct": -14.42,
+   "upside_left_pct": -14.14,
    "to_entry_pct": null,
    "status": "target",
    "status_text": "T1 hit",
    "symbol_nse": "BOSCHLTD",
-   "cmp": 58190.0,
-   "cmp_time": "2026-12-15T13:09:32.542350+05:30"
+   "cmp": 58000.0,
+   "cmp_time": "2026-12-16T08:40:59.421578+05:30"
   },
   {
    "name": "SURMA SGS",
@@ -2175,8 +2283,8 @@
    "status": "target",
    "status_text": "All targets hit",
    "symbol_nse": "SYRMA",
-   "cmp": 1621.7,
-   "cmp_time": "2026-12-15T13:09:32.542350+05:30"
+   "cmp": 1608.8,
+   "cmp_time": "2026-12-16T08:40:59.421578+05:30"
   },
   {
    "name": "TATA CONSUMER",
@@ -2210,8 +2318,8 @@
    "status": "target",
    "status_text": "All targets hit",
    "symbol_nse": "TATACONSUM",
-   "cmp": 1146.5,
-   "cmp_time": "2026-12-15T13:09:32.542350+05:30"
+   "cmp": 1144.4,
+   "cmp_time": "2026-12-16T08:40:59.421578+05:30"
   },
   {
    "name": "BLS POLYMERS",
@@ -2240,13 +2348,13 @@
    "sl_time": null,
    "realised_pct": 6.9,
    "pnl_pct": null,
-   "upside_left_pct": 2.85,
+   "upside_left_pct": 2.65,
    "to_entry_pct": null,
    "status": "target",
    "status_text": "T1 hit",
    "symbol_nse": "BLSPOLY",
-   "cmp": 316.0,
-   "cmp_time": "2026-12-15T13:09:32.542350+05:30"
+   "cmp": 316.6,
+   "cmp_time": "2026-12-16T08:40:59.421578+05:30"
   },
   {
    "name": "IIFL FINANCE",
@@ -2276,13 +2384,13 @@
    "sl_time": null,
    "realised_pct": null,
    "pnl_pct": null,
-   "upside_left_pct": 31.29,
-   "to_entry_pct": 28.82,
+   "upside_left_pct": 31.37,
+   "to_entry_pct": 28.89,
    "status": "missed",
    "status_text": "Entry not triggered",
    "symbol_nse": "IIFL",
-   "cmp": 525.55,
-   "cmp_time": "2026-12-15T13:09:32.542350+05:30"
+   "cmp": 525.25,
+   "cmp_time": "2026-12-16T08:40:59.421578+05:30"
   },
   {
    "name": "EICHER Motors",
@@ -2317,8 +2425,8 @@
    "status": "target",
    "status_text": "All targets hit",
    "symbol_nse": "EICHERMOT",
-   "cmp": 8462.5,
-   "cmp_time": "2026-12-15T13:09:32.542350+05:30"
+   "cmp": 8460.0,
+   "cmp_time": "2026-12-16T08:40:59.421578+05:30"
   },
   {
    "name": "PACE DIGITECH",
@@ -2347,14 +2455,14 @@
    "hit_time": null,
    "sl_time": null,
    "realised_pct": null,
-   "pnl_pct": -4.19,
-   "upside_left_pct": 8.17,
+   "pnl_pct": -3.19,
+   "upside_left_pct": 7.06,
    "to_entry_pct": null,
    "status": "active",
    "status_text": "Active",
    "symbol_nse": "PACEDIGITK",
-   "cmp": 171.02,
-   "cmp_time": "2026-12-15T13:09:32.542350+05:30"
+   "cmp": 172.8,
+   "cmp_time": "2026-12-16T08:40:59.421578+05:30"
   },
   {
    "name": "IDFCFB",
@@ -2390,8 +2498,8 @@
    "status": "target",
    "status_text": "All targets hit",
    "symbol_nse": "IDFCFIRSTB",
-   "cmp": 82.46,
-   "cmp_time": "2026-12-15T13:09:32.542350+05:30"
+   "cmp": 82.2,
+   "cmp_time": "2026-12-16T08:40:59.421578+05:30"
   },
   {
    "name": "PARAG",
@@ -2422,13 +2530,13 @@
    "sl_time": "2026-12-02",
    "realised_pct": -2.3,
    "pnl_pct": null,
-   "upside_left_pct": -4.19,
+   "upside_left_pct": -5.13,
    "to_entry_pct": null,
    "status": "sl",
    "status_text": "Stop loss hit",
    "symbol_nse": "PARAGMILK",
-   "cmp": 368.45,
-   "cmp_time": "2026-12-15T13:09:32.542350+05:30"
+   "cmp": 372.1,
+   "cmp_time": "2026-12-16T08:40:59.421578+05:30"
   },
   {
    "name": "RAYMOND LTD",
@@ -2463,7 +2571,7 @@
    "status_text": "All targets hit",
    "symbol_nse": "RAYMOND",
    "cmp": 1144.5,
-   "cmp_time": "2026-12-15T13:09:32.542350+05:30"
+   "cmp_time": "2026-12-16T08:40:59.421578+05:30"
   },
   {
    "name": "HDFCLIFE",
@@ -2492,13 +2600,13 @@
    "sl_time": "2026-11-26",
    "realised_pct": -1.48,
    "pnl_pct": null,
-   "upside_left_pct": -0.13,
+   "upside_left_pct": 0.44,
    "to_entry_pct": null,
    "status": "sl",
    "status_text": "Stop loss hit",
    "symbol_nse": "HDFCLIFE",
-   "cmp": 612.8,
-   "cmp_time": "2026-12-15T13:09:32.542350+05:30"
+   "cmp": 609.3,
+   "cmp_time": "2026-12-16T08:40:59.421578+05:30"
   },
   {
    "name": "TVS SUPPLY CHAIN",
@@ -2529,11 +2637,11 @@
    "sl_time": "2026-11-23",
    "realised_pct": -7.14,
    "pnl_pct": null,
-   "upside_left_pct": 140.82,
+   "upside_left_pct": 141.33,
    "to_entry_pct": null,
    "symbol_nse": "TVSSCS",
-   "cmp": 118.76,
-   "cmp_time": "2026-12-15T13:09:32.542350+05:30"
+   "cmp": 118.51,
+   "cmp_time": "2026-12-16T08:40:59.421578+05:30"
   }
  ]
 }
